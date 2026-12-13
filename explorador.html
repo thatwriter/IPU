@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explorador IPU · Naucalpan</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0f172a; --panel:#1e293b; --panel2:#273449;
+    --accent:#38bdf8; --accent2:#22d3ee; --ok:#10b981;
+    --warn:#f59e0b; --bad:#ef4444; --txt:#e2e8f0; --muted:#94a3b8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--txt)}
+  header{padding:24px 32px;background:linear-gradient(135deg,#0c4a6e,#0f172a);border-bottom:1px solid #334155}
+  header h1{margin:0;font-size:22px}
+  header p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  main{display:grid;grid-template-columns:360px 1fr;gap:16px;padding:16px;max-width:1600px;margin:0 auto}
+  .panel{background:var(--panel);border:1px solid #334155;border-radius:12px;padding:18px}
+  .panel h2{margin:0 0 14px;font-size:15px;color:var(--accent2)}
+  .slider-group{margin-bottom:14px}
+  .slider-group label{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}
+  .slider-group label span{color:var(--accent);font-weight:600}
+  input[type=range]{width:100%;accent-color:var(--accent)}
+  .sum-box{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border-radius:8px;background:var(--panel2);font-size:13px;margin-bottom:12px}
+  .sum-ok{color:var(--ok);font-weight:700}
+  .sum-bad{color:var(--bad);font-weight:700}
+  button{width:100%;padding:10px;border:0;border-radius:8px;background:var(--accent);color:#0f172a;font-weight:700;cursor:pointer;margin-top:6px}
+  button:hover{background:var(--accent2)}
+  .kpi-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:14px}
+  .kpi{background:var(--panel2);padding:10px;border-radius:8px;border-left:3px solid var(--accent)}
+  .kpi .lbl{font-size:11px;color:var(--muted);text-transform:uppercase}
+  .kpi .val{font-size:16px;font-weight:700;margin-top:2px}
+  table{width:100%;border-collapse:collapse;font-size:12px}
+  th,td{padding:7px 8px;text-align:right;border-bottom:1px solid #334155}
+  th{background:var(--panel2);color:var(--accent2);font-weight:600;text-align:right}
+  th:first-child,td:first-child{text-align:center}
+  tr:hover{background:#334155}
+  tr.best{background:rgba(16,185,129,.15)}
+  .badge{display:inline-block;padding:2px 6px;border-radius:4px;font-size:10px;font-weight:700}
+  .b-rojo{background:#7f1d1d;color:#fecaca}
+  .b-amarillo{background:#78350f;color:#fde68a}
+  .b-verde{background:#064e3b;color:#a7f3d0}
+  .chart-wrap{height:260px;margin-top:10px}
+  .match-info{font-size:12px;color:var(--muted);margin-bottom:8px}
+  .legend{display:flex;gap:10px;font-size:11px;color:var(--muted);margin-top:6px;flex-wrap:wrap}
+  .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+  .l-deg::before{background:#38bdf8}
+  .l-poi::before{background:#38bdf8}
+  .l-sin::before{background:#38bdf8}
+  .l-tra::before{background:#38bdf8}
+  @media (max-width: 900px) {
+    main { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>📊 Explorador Interactivo de Escenarios IPU · Naucalpan</h1>
+  <p>Ajusta los pesos para explorar combinaciones. Se busca el escenario precalculado más cercano.</p>
+</header>
+<main>
+  <section class="panel">
+    <h2>⚙️ Pesos del IPU</h2>
+    <div class="sum-box">
+      <span>Suma de pesos:</span>
+      <span id="sumLabel" class="sum-ok">1.0</span>
+    </div>
+
+    <div class="slider-group">
+      <label>Degradación <span id="v-deg">0.25</span></label>
+      <input type="range" id="s-deg" min="0.1" max="0.8" step="0.1" value="0.25">
+    </div>
+    <div class="slider-group">
+      <label>POI <span id="v-poi">0.25</span></label>
+      <input type="range" id="s-poi" min="0.1" max="0.8" step="0.1" value="0.25">
+    </div>
+    <div class="slider-group">
+      <label>Siniestralidad <span id="v-sin">0.25</span></label>
+      <input type="range" id="s-sin" min="0.1" max="0.8" step="0.1" value="0.25">
+    </div>
+    <div class="slider-group">
+      <label>Tráfico <span id="v-tra">0.25</span></label>
+      <input type="range" id="s-tra" min="0.1" max="0.8" step="0.1" value="0.25">
+    </div>
+
+    <button id="btn-reset">Reiniciar (0.25 / 0.25 / 0.25 / 0.25)</button>
+    <button id="btn-best" style="background:var(--ok);color:#fff">Usar mejor escenario histórico</button>
+    <button id="btn-worst" style="background:var(--bad);color:#fff">Usar peor escenario histórico</button>
+  </section>
+
+  <section>
+    <div class="panel">
+      <h2>🎯 Escenario más cercano a tu selección</h2>
+      <div class="match-info" id="matchInfo">Cargando...</div>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="lbl">Costo total</div><div class="val" id="k-costo">—</div></div>
+        <div class="kpi"><div class="lbl">Tiempo promedio</div><div class="val" id="k-tiempo">—</div></div>
+        <div class="kpi"><div class="lbl">% Críticos atendidos</div><div class="val" id="k-crit">—</div></div>
+        <div class="kpi"><div class="lbl">Ahorro estimado</div><div class="val" id="k-ahorro">—</div></div>
+      </div>
+      <div class="chart-wrap"><canvas id="chartRadar"></canvas></div>
+    </div>
+
+    <div class="panel" style="margin-top:16px">
+      <h2>📋 Top 10 escenarios más cercanos</h2>
+      <table id="tbl">
+        <thead>
+          <tr>
+            <th>#</th><th>Deg</th><th>POI</th><th>Sini</th><th>Tráf</th>
+            <th>Costo (MXN)</th><th>Tiempo (min)</th><th>% Críticos</th><th>Ahorro %</th><th>Δ</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<script>
+let DATA = null;
+let chart = null;
+let RANGES = null;
+
+const sliders = {
+  deg: document.getElementById('s-deg'),
+  poi: document.getElementById('s-poi'),
+  sin: document.getElementById('s-sin'),
+  tra: document.getElementById('s-tra'),
+};
+const labels = {
+  deg: document.getElementById('v-deg'),
+  poi: document.getElementById('v-poi'),
+  sin: document.getElementById('v-sin'),
+  tra: document.getElementById('v-tra'),
+};
+
+const METRICS = [
+  { key: 'porcentaje_criticos_atendidos', label: '% Críticos atendidos', higherIsBetter: true },
+  { key: 'ahorro_estimado_pct',           label: 'Ahorro estimado %',   higherIsBetter: true },
+  { key: 'costo_total_mxn',               label: 'Eficiencia de costo', higherIsBetter: false },
+  { key: 'tiempo_promedio_min',           label: 'Rapidez de intervención', higherIsBetter: false },
+];
+
+function fmtMXN(v){ return '$' + Number(v).toLocaleString('es-MX',{maximumFractionDigits:0}); }
+
+function currentWeights(){
+  return {
+    peso_degradacion: parseFloat(sliders.deg.value),
+    peso_poi:         parseFloat(sliders.poi.value),
+    peso_siniestralidad: parseFloat(sliders.sin.value),
+    peso_trafico:     parseFloat(sliders.tra.value),
+  };
+}
+
+function updateSum(){
+  const w = currentWeights();
+  const s = +(w.peso_degradacion + w.peso_poi + w.peso_siniestralidad + w.peso_trafico).toFixed(2);
+  const el = document.getElementById('sumLabel');
+  el.textContent = s.toFixed(1);
+  el.className = Math.abs(s - 1.0) < 1e-6 ? 'sum-ok' : 'sum-bad';
+}
+
+function dist(a, b){
+  return Math.sqrt(
+    (a.peso_degradacion-b.peso_degradacion)**2 +
+    (a.peso_poi-b.peso_poi)**2 +
+    (a.peso_siniestralidad-b.peso_siniestralidad)**2 +
+    (a.peso_trafico-b.peso_trafico)**2
+  );
+}
+
+function computeRanges(){
+  const r = {};
+  METRICS.forEach(m => {
+    const vals = DATA.escenarios.map(e => e[m.key]);
+    r[m.key] = { min: Math.min(...vals), max: Math.max(...vals) };
+  });
+  return r;
+}
+
+function normalize(value, metric){
+  const { min, max } = RANGES[metric.key];
+  if (max === min) return 50;
+  let n = (value - min) / (max - min) * 100;
+  if (!metric.higherIsBetter) n = 100 - n;
+  return Math.max(0, Math.min(100, n));
+}
+
+function radarValuesFor(scenario){
+  return METRICS.map(m => normalize(scenario[m.key], m));
+}
+
+function nearestAndTopN(target, n=10){
+  const ranked = DATA.escenarios.map(e => ({...e, _d: dist(target, e)}));
+  ranked.sort((a,b) => a._d - b._d);
+  return ranked.slice(0, n);
+}
+
+function render(target){
+  const top = nearestAndTopN(target, 10);
+  const best = top[0];
+  const bestHist = DATA.escenarios[0];
+
+  document.getElementById('matchInfo').innerHTML =
+    `Pesos seleccionados: <b>(${target.peso_degradacion.toFixed(1)}, ${target.peso_poi.toFixed(1)}, ${target.peso_siniestralidad.toFixed(1)}, ${target.peso_trafico.toFixed(1)})</b> · ` +
+    `Escenario más cercano: <b>(${best.peso_degradacion.toFixed(1)}, ${best.peso_poi.toFixed(1)}, ${best.peso_siniestralidad.toFixed(1)}, ${best.peso_trafico.toFixed(1)})</b> · Δ = ${best._d.toFixed(3)}`;
+
+  document.getElementById('k-costo').textContent = fmtMXN(best.costo_total_mxn);
+  document.getElementById('k-tiempo').textContent = best.tiempo_promedio_min.toFixed(1) + ' min';
+  document.getElementById('k-crit').textContent = best.porcentaje_criticos_atendidos.toFixed(1) + '%';
+  document.getElementById('k-ahorro').textContent = best.ahorro_estimado_pct.toFixed(1) + '%';
+
+  const tbody = document.querySelector('#tbl tbody');
+  tbody.innerHTML = top.map((e, i) => `
+    <tr class="${i===0?'best':''}">
+      <td>${i+1}</td>
+      <td>${e.peso_degradacion.toFixed(1)}</td>
+      <td>${e.peso_poi.toFixed(1)}</td>
+      <td>${e.peso_siniestralidad.toFixed(1)}</td>
+      <td>${e.peso_trafico.toFixed(1)}</td>
+      <td>${fmtMXN(e.costo_total_mxn)}</td>
+      <td>${e.tiempo_promedio_min.toFixed(1)}</td>
+      <td>${e.porcentaje_criticos_atendidos.toFixed(1)}%</td>
+      <td>${e.ahorro_estimado_pct.toFixed(1)}%</td>
+      <td>${e._d.toFixed(3)}</td>
+    </tr>`).join('');
+
+  const valuesSel  = radarValuesFor(best);
+  const valuesHist = radarValuesFor(bestHist);
+
+  if (chart) chart.destroy();
+  chart = new Chart(document.getElementById('chartRadar'), {
+    type: 'radar',
+    data: {
+      labels: METRICS.map(m => m.label),
+      datasets: [
+        {
+          label: 'Tu selección',
+          data: valuesSel,
+          borderColor: '#38bdf8',
+          backgroundColor: 'rgba(56,189,248,.2)',
+          pointBackgroundColor: '#38bdf8',
+        },
+        {
+          label: 'Mejor histórico',
+          data: valuesHist,
+          borderColor: '#10b981',
+          backgroundColor: 'rgba(16,185,129,.15)',
+          pointBackgroundColor: '#10b981',
+        }
+      ]
+    },
+    options: {
+      responsive:true, maintainAspectRatio:false,
+      scales:{
+        r:{
+          min:0, max:100,
+          ticks:{ stepSize:20, color:'#94a3b8', backdropColor:'transparent', callback: v => v + '%' },
+          grid:{color:'#334155'},
+          angleLines:{color:'#334155'},
+          pointLabels:{color:'#e2e8f0', font:{size:11}}
+        }
+      },
+      plugins:{
+        legend:{ labels:{color:'#e2e8f0'} },
+        tooltip:{
+          callbacks:{
+            label: ctx => `${ctx.dataset.label}: ${ctx.parsed.r.toFixed(1)}%`
+          }
+        }
+      }
+    }
+  });
+}
+
+function onSliderChange(changedKey){
+  const others = Object.keys(sliders).filter(k => k !== changedKey);
+  const changedVal = parseFloat(sliders[changedKey].value);
+  const remaining = +(1.0 - changedVal).toFixed(1);
+
+  if (remaining < 0.3) {
+    sliders[changedKey].value = (1.0 - 0.3).toFixed(1);
+  }
+
+  const othersSum = others.reduce((s,k) => s + parseFloat(sliders[k].value), 0);
+  const rem2 = +(1.0 - parseFloat(sliders[changedKey].value)).toFixed(1);
+
+  if (othersSum > 0) {
+    const factor = rem2 / othersSum;
+    others.forEach(k => {
+      let nv = Math.round(parseFloat(sliders[k].value) * factor * 10) / 10;
+      nv = Math.max(0.1, Math.min(0.8, nv));
+      sliders[k].value = nv;
+    });
+  }
+
+  Object.keys(labels).forEach(k => labels[k].textContent = parseFloat(sliders[k].value).toFixed(2));
+  updateSum();
+  render(currentWeights());
+}
+
+Object.keys(sliders).forEach(k => {
+  sliders[k].addEventListener('input', () => onSliderChange(k));
+});
+
+document.getElementById('btn-reset').onclick = () => {
+  Object.values(sliders).forEach(s => s.value = 0.25);
+  Object.keys(labels).forEach(k => labels[k].textContent = '0.25');
+  updateSum(); render(currentWeights());
+};
+document.getElementById('btn-best').onclick = () => {
+  const b = DATA.escenarios[0];
+  sliders.deg.value = b.peso_degradacion;
+  sliders.poi.value = b.peso_poi;
+  sliders.sin.value = b.peso_siniestralidad;
+  sliders.tra.value = b.peso_trafico;
+  Object.keys(labels).forEach(k => labels[k].textContent = parseFloat(sliders[k].value).toFixed(2));
+  updateSum(); render(currentWeights());
+};
+document.getElementById('btn-worst').onclick = () => {
+  const b = DATA.escenarios[DATA.escenarios.length-1];
+  sliders.deg.value = b.peso_degradacion;
+  sliders.poi.value = b.peso_poi;
+  sliders.sin.value = b.peso_siniestralidad;
+  sliders.tra.value = b.peso_trafico;
+  Object.keys(labels).forEach(k => labels[k].textContent = parseFloat(sliders[k].value).toFixed(2));
+  updateSum(); render(currentWeights());
+};
+
+fetch('./ipu_escenarios.json')
+  .then(r => {
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return r.json();
+  })
+  .then(d => {
+    DATA = d;
+    RANGES = computeRanges();
+    updateSum();
+    render(currentWeights());
+  })
+  .catch(err => {
+    document.getElementById('matchInfo').textContent = 'Error cargando ipu_escenarios.json: ' + err.message;
+  });
+</script>
+</body>
+</html>

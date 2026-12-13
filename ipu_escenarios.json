@@ -1,0 +1,847 @@
+{
+  "ciudad": "Naucalpan",
+  "fecha": "2026-12-03",
+  "costo_total_base_mxn": 28742545117.880688,
+  "escenarios": [
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.7000000000000001,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 29015776949.86369,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.4438544821006347,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.7000000000000001,
+      "costo_total_mxn": 28742545117.880688,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.157630563736674,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.6,
+      "costo_total_mxn": 29108725563.61719,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.041481727299124735,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.6,
+      "costo_total_mxn": 27536953026.916687,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.029037209109387317,
+      "ahorro_estimado_pct": 4.194451416948475
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.6,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28619375653.90369,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.029037209109387317,
+      "ahorro_estimado_pct": 0.42852664394140705
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.6,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 29265337543.144688,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.016592690919649895,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 29285153464.47219,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.008296345459824947,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.7000000000000001,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 23211993639.58069,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 19.24169016911259
+    },
+    {
+      "peso_degradacion": 0.6,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 23488495860.93619,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 18.27969386634436
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 23805677106.88869,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 17.17616860561447
+    },
+    {
+      "peso_degradacion": 0.6,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 23891953186.292686,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 16.87600006086607
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 24267701351.07919,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 15.568710942086007
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 24273848012.36269,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 15.547325705467985
+    },
+    {
+      "peso_degradacion": 0.6,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 24667266566.33069,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 14.178558422144649
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 24698304148.177692,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 14.070573615233117
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 24779386718.03219,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 13.788474136839834
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 24991238646.54169,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 13.0514067420053
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 25223838692.679188,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 12.242153263638855
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 25232769671.91769,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 12.211080930963114
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 25470722461.886692,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 11.383204384216484
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 25512460832.302692,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 11.237989789458712
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 25575479666.46719,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 11.018736992234112
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 25857945957.87269,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 10.035990717514764
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 25938624943.67819,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 9.755295373819163
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 26102798695.45669,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 9.184108128204048
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.6,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 26103643369.14619,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 9.18116937074177
+    },
+    {
+      "peso_degradacion": 0.5,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 26149203331.86869,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 9.02265883336366
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 26255964354.35719,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 8.651219832222168
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 26347397686.53619,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 8.333108364347597
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 26498191481.07219,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 7.808472171144965
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 26576853655.236187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 7.53479364392553
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 26637446535.96619,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 7.323981134172142
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 26857930375.64419,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 6.556881913230717
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 26860583566.07619,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 6.5476510312015845
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 26931636424.94169,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 6.300446552356409
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 26962955364.12769,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 6.191482857396369
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 27078955644.047188,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 5.787898973492722
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 27181840554.27719,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 5.429945598772267
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 27267194422.522686,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 5.132985576980753
+    },
+    {
+      "peso_degradacion": 0.4,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 27286046438.747692,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 5.067396339327345
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 27374597315.103687,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 4.759313405151455
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 27539381237.755188,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 4.186003275600713
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 27592526557.60819,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 4.001102044220417
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 27647533212.41419,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 3.8097249251086485
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 27758488273.683193,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 3.423694179348491
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 27772326921.104687,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 3.3755472690288335
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.7000000000000001,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 27772327636.536186,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 3.3755447799260208
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 27940714372.49169,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.789699875569396
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28012472066.25969,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.540043161198069
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28041812534.915688,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.437962887737022
+    },
+    {
+      "peso_degradacion": 0.30000000000000004,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28076744337.13119,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.3164294533378094
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 28082214150.33569,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.2973990815246426
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.6,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28083377399.71219,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 2.2933519473139152
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 28194582362.030186,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 1.9064517550660964
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28281464227.72569,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 1.6041755810558334
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 28291783649.95519,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 1.5682726288740567
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28368595920.468193,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 1.3010302180229028
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 28437146468.510185,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 1.0625316864528944
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 28458841670.58469,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.9870505417403197
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 28537700239.68969,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.7126887245053504
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 28552339658.29869,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.6617558006847157
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.1,
+      "peso_trafico": 0.6,
+      "costo_total_mxn": 28652120609.610188,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.31460160504105383
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28652846613.98169,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.31207571748125273
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28695131943.919186,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.16495816138427655
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.6,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28713749173.062187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.10018578626354024
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 28734050507.967194,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.029554132658249355
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28766695544.877193,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.2,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 28785211052.945187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 28824908682.931686,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 28922193725.98769,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 29000820518.76519,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.2,
+      "peso_trafico": 0.5,
+      "costo_total_mxn": 29062118693.99869,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.5,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 29089279601.52319,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 29146578132.76919,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 29200334923.805187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.30000000000000004,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 29247085372.268185,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.4,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 29287850483.431187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.6,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 29311433611.40319,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 29321114695.24219,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 29352301745.591694,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.4,
+      "peso_trafico": 0.4,
+      "costo_total_mxn": 29374675240.94319,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.30000000000000004,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.1,
+      "costo_total_mxn": 29374695510.62469,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.1,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.30000000000000004,
+      "costo_total_mxn": 29379331996.484688,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    },
+    {
+      "peso_degradacion": 0.1,
+      "peso_poi": 0.2,
+      "peso_siniestralidad": 0.5,
+      "peso_trafico": 0.2,
+      "costo_total_mxn": 29380283738.410187,
+      "tiempo_promedio_min": 24166.0,
+      "porcentaje_criticos_atendidos": 0.0,
+      "ahorro_estimado_pct": 0.0
+    }
+  ]
+}
